@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | Kedai Kopi</title>
+  <link rel="icon" type="image/png" href="assets/images/logo/brand.png">
+  <link rel="prefetch" href="menu.html">
+  <link rel="prefetch" href="pesanan.html">
+  <link rel="prefetch" href="riwayat.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="hero-bg flex flex-col h-[100dvh] overflow-hidden">
+
+  <header class="w-full px-6 sm:px-10 lg:px-14 pt-5 pb-2 sm:pt-7 sm:pb-3 sticky top-0 z-40 shrink-0">
+    <div class="relative flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center shrink-0 anim-top" style="animation-delay: 0.05s;">
+        <img src="assets/images/logo/brand.png" class="h-8 sm:h-10 w-auto logo-white object-contain">
+      </a>
+
+      <nav class="md:absolute md:inset-x-0 md:mx-auto md:w-fit flex items-center gap-1 sm:gap-1.5 nav-pill rounded-full p-1.5 anim-top" style="animation-delay: 0.16s;">
+        <a href="index.html" class="nav-icon-link w-10 h-10 rounded-full bg-white text-[#462b1a] flex items-center justify-center shadow-sm">
+          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span class="nav-tooltip">Beranda</span>
+        </a>
+
+        <a href="menu.html" class="nav-icon-link w-10 h-10 rounded-full text-white/85 hover:text-white hover:bg-white/10 flex items-center justify-center">
+          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+          </svg>
+          <span class="nav-tooltip">Menu</span>
+        </a>
+
+        <a href="pesanan.html" class="nav-icon-link w-10 h-10 rounded-full text-white/85 hover:text-white hover:bg-white/10 flex items-center justify-center">
+          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span id="cart-badge" class="hidden absolute top-0.5 right-0.5 bg-white text-[#462b1a] text-[10px] font-bold w-4 h-4 rounded-full items-center justify-center shadow">0</span>
+          <span class="nav-tooltip">Pesanan</span>
+        </a>
+
+        <a href="riwayat.html" class="nav-icon-link w-10 h-10 rounded-full text-white/85 hover:text-white hover:bg-white/10 flex items-center justify-center">
+          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+          <span class="nav-tooltip">Riwayat</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center w-full max-w-[1360px] mx-auto px-6 sm:px-10 lg:px-14 py-2 sm:py-4 overflow-hidden">
+    <section class="w-full grid grid-cols-1 lg:grid-cols-12 items-center gap-3 sm:gap-5 lg:gap-4">
+      <div class="lg:col-span-6 order-2 lg:order-1">
+        <h1 id="hero-heading" class="display-title text-3xl sm:text-5xl lg:text-[4.5rem] xl:text-[5rem] font-extrabold uppercase leading-[0.94] anim-up" style="animation-delay: 0.24s;">
+          <span id="menu-title" class="block">CHOCOPIA LATTE</span>
+        </h1>
+
+        <div id="hero-sub" class="mt-2 sm:mt-5 text-[11px] sm:text-sm tracking-wide uppercase font-medium text-white/95 anim-up" style="animation-delay: 0.36s;">
+          <p id="sub-series">KOPI + SUSU</p>
+        </div>
+
+        <p id="desc-text" class="mt-1.5 sm:mt-2.5 text-xs sm:text-sm text-white/85 max-w-md leading-relaxed line-clamp-2 sm:line-clamp-none anim-up" style="animation-delay: 0.46s;">
+          Perpaduan kopi pilihan dan susu segar yang creamy, disajikan dingin untuk menemani harimu.
+        </p>
+
+        <div class="mt-4 sm:mt-8 flex flex-wrap items-center gap-4 sm:gap-8 anim-up" style="animation-delay: 0.56s;">
+          <a href="menu.html" class="bg-white text-[#462b1a] font-bold text-[11px] sm:text-sm tracking-wider uppercase px-6 py-2.5 sm:px-8 sm:py-3.5 rounded-full shadow-lg hover:bg-[#f7efe8] transition">
+            PESAN SEKARANG
+          </a>
+
+          <a href="menu.html" class="inline-flex items-center gap-2 sm:gap-3 text-[11px] sm:text-sm font-semibold tracking-wider uppercase text-white border-b border-white/60 pb-1 sm:pb-1.5 hover:border-white transition">
+            <span>LIHAT SEMUA MENU</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <div id="variant-list" class="mt-4 sm:mt-8 lg:mt-10 grid grid-cols-6 gap-2 sm:flex sm:flex-wrap sm:gap-3"></div>
+      </div>
+
+      <div class="lg:col-span-6 order-1 lg:order-2 flex items-center justify-center relative">
+        <img id="hero-image" src="assets/images/products/CHOCOPIA LATTE.png" class="main-product-img anim-product h-[25vh] max-h-[195px] sm:h-[32vh] sm:max-h-[280px] lg:h-auto lg:w-[500px] xl:w-[540px] lg:max-h-[72vh] w-auto object-contain relative z-10 select-none" style="animation-delay: 0.32s;">
+      </div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
